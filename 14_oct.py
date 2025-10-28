@@ -53,10 +53,8 @@ st.markdown(
         
          background-color: #004685;
         }
-    .stApp11 {
-             background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSQCvCEqMnhrmjNsxT52Murg5ggT-52I7zOgo-zTqL5_pbCNZkEE83wKE-ZCPIgAC0zk8&usqp=CAU");
-             background-attachment: fixed;
-             background-size: cover
+    p {
+             color: #FFFFFF;
          }
     </style>
     
