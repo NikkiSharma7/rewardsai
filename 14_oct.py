@@ -855,10 +855,7 @@ def load_offers_catalog(path: Optional[str] = None) -> pd.DataFrame:
     if path:
         candidates.append(path)
     candidates += [
-        "data/offers_catalog.txt", "data/offers_catalog.csv",
-        "offers_catalog.txt", "offers_catalog.csv",
-        "data/offer_catelog.txt", "data/offer_catelog.csv",
-        "offer_catelog.txt", "offer_catelog.csv"
+        "data/offers_catalog_updated.txt", "data/offers_catalog_updated.csv"
     ]
 
     tried = []
