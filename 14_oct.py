@@ -53,9 +53,10 @@ st.markdown(
         
          background-color: #004685;
         }
-    p {
-             color: #FFFFFF;
-         }
+        p{
+            color: #FFFFFF;  
+        }
+   
     </style>
     
     """,
